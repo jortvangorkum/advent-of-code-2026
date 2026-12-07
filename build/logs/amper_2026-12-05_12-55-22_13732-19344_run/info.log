@@ -1,0 +1,6 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:17.067 INFO  :advent-of-code-2026:compileJvm Slf4jExtensionsKt         Compiling module 'advent-of-code-2026' for platform 'jvm'...
+00:18.525 INFO  :advent-of-code-2026:compileJvm KotlinBuildToolsApiKt     Non-incremental compilation will be performed: Unknown inputs changes
+00:21.543 INFO  :advent-of-code-2026:compileJvm MessagesKt                Compilation successful for 'advent-of-code-2026' [jvm]

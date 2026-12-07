@@ -1,0 +1,6 @@
+Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
+running on Windows 11 10.0 jvm arch amd64
+
+00:01.367 INFO  :advent-of-code-2026:compileJvm Slf4jExtensionsKt         Compiling module 'advent-of-code-2026' for platform 'jvm'...
+00:04.567 INFO  :advent-of-code-2026:compileJvm MessagesKt                Compilation successful for 'advent-of-code-2026' [jvm]
+00:04.752 ERROR                           MainKt                    Task ':advent-of-code-2026:runJvm' failed: Process failed with exit code 1

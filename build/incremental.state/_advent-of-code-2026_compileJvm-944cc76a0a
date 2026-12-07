@@ -1,0 +1,46 @@
+{
+    "codeVersion": "0.14.1",
+    "inputValues": {
+        "java.annotation.processor.generated.dir": "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\build\\generated\\advent-of-code-2026\\main\\src\\apt\\java",
+        "jdk.home": "C:\\Program Files\\Eclipse Adoptium\\jdk-25.0.3.9-hotspot",
+        "jdk.version": "25.0.3",
+        "plugins.config": "[]",
+        "target.platforms": "JVM",
+        "task.output.root": "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\build\\artifacts\\CompiledJvmArtifact\\advent-of-code-2026jvm",
+        "toolchains.identifiy": "2.4.20",
+        "user.settings": "{\"kotlin\":{\"compilerVersion\":\"2.4.20\",\"languageVersion\":null,\"apiVersion\":null,\"compileIncrementally\":true,\"allWarningsAsErrors\":false,\"suppressWarnings\":false,\"explicitApi\":\"Disable\",\"debug\":null,\"optimization\":null,\"verbose\":false,\"progressiveMode\":false,\"linkerOptions\":[],\"languageFeatures\":[],\"optIns\":[],\"storeJavaParameterNames\":false,\"freeCompilerArgs\":[],\"compilerPlugins\":[]},\"jvmRelease\":25,\"java\":{\"freeCompilerArgs\":[],\"annotationProcessorOptions\":{},\"compileIncrementally\":false}}"
+    },
+    "inputFiles": [
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\src",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\resources",
+        "C:\\Users\\jortv\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.4.20\\kotlin-stdlib-2.4.20.jar",
+        "C:\\Users\\jortv\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar"
+    ],
+    "inputFilesState": {
+        "C:\\Users\\jortv\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\annotations\\13.0\\annotations-13.0.jar": "size 17536 mtime 2026-12-05T11:52:47.8354711Z",
+        "C:\\Users\\jortv\\AppData\\Local\\JetBrains\\Kotlin\\.m2.cache\\org\\jetbrains\\kotlin\\kotlin-stdlib\\2.4.20\\kotlin-stdlib-2.4.20.jar": "size 1853314 mtime 2026-12-05T11:52:47.4073966Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\resources": "MISSING",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\src\\main.kt": "size 58 mtime 2026-12-05T12:17:38.328Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\src\\puzzles\\puzzle1\\input.txt": "size 10038 mtime 2026-12-05T11:59:47.964Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\src\\puzzles\\puzzle1\\puzzle1.kt": "size 918 mtime 2026-12-05T12:26:03.323Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\src\\puzzles\\puzzle2\\input.txt": "size 1012 mtime 2026-12-05T12:17:50.5Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\src\\puzzles\\puzzle2\\puzzle2.kt": "size 1037 mtime 2026-12-05T13:39:28.66Z"
+    },
+    "outputValues": {
+        "jvmCompilerBuildProblems": "[]"
+    },
+    "outputFiles": [
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\build\\artifacts\\CompiledJvmArtifact\\advent-of-code-2026jvm\\kotlin-output"
+    ],
+    "outputFilesState": {
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\build\\artifacts\\CompiledJvmArtifact\\advent-of-code-2026jvm\\kotlin-output\\META-INF\\advent-of-code-2026.kotlin_module": "size 96 mtime 2026-12-05T13:39:33.2488927Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\build\\artifacts\\CompiledJvmArtifact\\advent-of-code-2026jvm\\kotlin-output\\MainKt.class": "size 561 mtime 2026-12-05T13:03:30.1529875Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\build\\artifacts\\CompiledJvmArtifact\\advent-of-code-2026jvm\\kotlin-output\\puzzles\\puzzle1\\Puzzle1Kt$part1$$inlined$sortedByDescending$1.class": "size 2075 mtime 2026-12-05T13:03:30.1549906Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\build\\artifacts\\CompiledJvmArtifact\\advent-of-code-2026jvm\\kotlin-output\\puzzles\\puzzle1\\Puzzle1Kt$part2$$inlined$sortedBy$1.class": "size 2015 mtime 2026-12-05T13:03:30.1569871Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\build\\artifacts\\CompiledJvmArtifact\\advent-of-code-2026jvm\\kotlin-output\\puzzles\\puzzle1\\Puzzle1Kt.class": "size 7429 mtime 2026-12-05T13:03:30.1539873Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\build\\artifacts\\CompiledJvmArtifact\\advent-of-code-2026jvm\\kotlin-output\\puzzles\\puzzle2\\Puzzle2Kt$part2$$inlined$groupingBy$1.class": "size 2518 mtime 2026-12-05T13:39:33.2488927Z",
+        "C:\\Users\\jortv\\Documents\\Menditect\\GitHub\\advent-of-code-2026\\build\\artifacts\\CompiledJvmArtifact\\advent-of-code-2026jvm\\kotlin-output\\puzzles\\puzzle2\\Puzzle2Kt.class": "size 4961 mtime 2026-12-05T13:39:33.247893Z"
+    },
+    "excludedOutputFiles": [],
+    "dynamicInputs": {}
+}
