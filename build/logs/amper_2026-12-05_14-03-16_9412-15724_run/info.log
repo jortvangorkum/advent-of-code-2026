@@ -1,7 +1,0 @@
-Kotlin Toolchain version 0.14.1 (f53674b, 2026-11-19)
-running on Windows 11 10.0 jvm arch amd64
-
-00:01.404 INFO  :advent-of-code-2026:compileJvm Slf4jExtensionsKt         Compiling module 'advent-of-code-2026' for platform 'jvm'...
-00:03.758 ERROR :advent-of-code-2026:compileJvm LoggingProblemReporter    C:\Users\jortv\Documents\Menditect\GitHub\advent-of-code-2026\src\puzzles\puzzle2\puzzle2.kt:32:1: Missing return statement.
-00:03.760 ERROR :advent-of-code-2026:compileJvm KotlinBuildToolsApiKt     C:/Users/jortv/Documents/Menditect/GitHub/advent-of-code-2026/src/puzzles/puzzle2/puzzle2.kt:32:1: Missing return statement.
-00:03.805 ERROR                           MainKt                    Task ':advent-of-code-2026:compileJvm' failed: Kotlin compilation failed with 1 errors (see above)
